@@ -31,6 +31,7 @@ This page is intended to collect initial ideas down for the hardware and softwar
   * Programmed via the reset pin, so fewer pins needed for programming interface
 
 ## Rough BoM
+
 Note: this is a very rough estimate right now
 
 | Description | Part | Supplier | Cost | Min Order | Link |
