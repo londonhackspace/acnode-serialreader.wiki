@@ -30,6 +30,12 @@ This page is intended to collect initial ideas down for the hardware and softwar
   * low cost
   * Programmed via the reset pin, so fewer pins needed for programming interface
 
+* Physical requirements
+  * Needs to fit inside not-very-deep BS standard backboxes. Possibly stacked under PN532 module.
+  * PN532 module interferes with microcontrollers if mounted too close
+  * Needs to be able to read bank card RFID through plate glass
+  * Button in enclosure for doorbell needs to be reasonably IP44
+
 ## Rough BoM
 
 Note: this is a very rough estimate right now
