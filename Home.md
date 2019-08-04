@@ -7,15 +7,16 @@ This page is intended to collect initial ideas down for the hardware and softwar
 * Robust design to be as error-free as possible
 * Generic: Can be used for different use cases with the same hardware if possible, reducing the number of variants we need to keep track of
 
-## The Plan
+## The Plan
+
 ### Rough initial braindump
 * ATMEGA88 microcontroller
 * Elechouse PN532 module, as we have used before
-** Connected via i2c because it uses the fewest pins, and will work nicely in this setup
+  * Connected via i2c because it uses the fewest pins, and will work nicely in this setup
 * RS-422 driver TBD
 * Temperature sensor, 'cos why not?
 * Full duplex is probably easier to do software-wise, less headache of sequencing
-** That said, half duplex probably isn't that bad...
+  * That said, half duplex probably isn't that bad
 * powered by 12V supply to prevent losses in cables from becoming problematic
 
 ### Some Notes
@@ -36,7 +37,7 @@ This page is intended to collect initial ideas down for the hardware and softwar
   * Needs to be able to read bank card RFID through plate glass
   * Button in enclosure for doorbell needs to be reasonably IP44
 
-## Rough BoM
+## Rough BoM
 
 Note: this is a very rough estimate right now
 
